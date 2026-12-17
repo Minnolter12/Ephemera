@@ -1,0 +1,5 @@
+*.vert linguist-language=GLSL
+*.frag linguist-language=GLSL
+*.glsl linguist-language=GLSL
+*.vs linguist-language=GLSL
+*.fs linguist-language=GLSL
